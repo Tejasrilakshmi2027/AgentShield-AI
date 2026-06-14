@@ -1,0 +1,7 @@
+streamlit
+pandas
+plotly
+fpdf
+scikit-learn
+joblib
+pytest
